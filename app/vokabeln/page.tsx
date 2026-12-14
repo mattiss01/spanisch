@@ -675,7 +675,7 @@ export default function VokabelnPage() {
         sortKey = day;
         label = day === today ? 'Due today'
           : day === tomorrow ? 'Tomorrow'
-          : new Date(day).toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' });
+          : new Date(day).toLocaleDateString('en-GB', { weekday: 'short', month: 'short', day: 'numeric' });
       }
       const b = buckets.get(key) ?? { sortKey, label, entries: [] };
       b.entries.push(w);
@@ -697,7 +697,7 @@ export default function VokabelnPage() {
   function renderCard(entry: VocabEntry) {
     const level = getLevel(entry);
     const reviewDate = entry.nextReview
-      ? new Date(entry.nextReview).toLocaleDateString()
+      ? new Date(entry.nextReview).toLocaleDateString('en-GB', { timeZone: 'Europe/Berlin' }) // DD/MM/YYYY
       : null;
     return (
       <div
