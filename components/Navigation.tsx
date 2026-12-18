@@ -13,6 +13,8 @@ const nav = [
   { href: '/konjugation', label: 'Verbs', icon: '🔤' },
   // Global competitive leaderboard — everyone sees the same standings.
   { href: '/race', label: 'The Race', icon: '🏁' },
+  // Graded Spanish reading — tap words to translate / add to vocab (German→Spanish learners).
+  { href: '/geschichten', label: 'Stories', icon: '📚', onlyDirection: 'de_to_es' as const },
   { href: '/erfolge', label: 'Achievements', icon: '🏆' },
   // German declension practice — only relevant for Spanish→German learners (Marina).
   { href: '/artikel', label: 'Artikel', icon: '🇩🇪', onlyDirection: 'es_to_de' as const },
