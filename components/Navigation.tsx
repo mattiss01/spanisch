@@ -9,12 +9,14 @@ import { formatStars } from '@/lib/race';
 
 const nav = [
   { href: '/vokabeln', label: 'Vocabulary', icon: '📖' },
-  { href: '/saetze', label: 'Sentences', icon: '✍️' },
+  // Graded Spanish reading — tap words to translate / add to vocab (German→Spanish learners).
+  { href: '/geschichten', label: 'Stories', icon: '📚', onlyDirection: 'de_to_es' as const },
   { href: '/konjugation', label: 'Verbs', icon: '🔤' },
   // Global competitive leaderboard — everyone sees the same standings.
   { href: '/race', label: 'The Race', icon: '🏁' },
-  // Graded Spanish reading — tap words to translate / add to vocab (German→Spanish learners).
-  { href: '/geschichten', label: 'Stories', icon: '📚', onlyDirection: 'de_to_es' as const },
+  // After the first four: in "More" on mobile — except for es→de learners (no Stories),
+  // for whom it moves up into the bar.
+  { href: '/saetze', label: 'Sentences', icon: '✍️' },
   { href: '/erfolge', label: 'Achievements', icon: '🏆' },
   // German declension practice — only relevant for Spanish→German learners (Marina).
   { href: '/artikel', label: 'Artikel', icon: '🇩🇪', onlyDirection: 'es_to_de' as const },
