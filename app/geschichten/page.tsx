@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useProfile } from '@/lib/use-profile';
 import { useReadStories } from '@/lib/use-read-stories';
-import { STORIES, STORY_LEVELS, storyWordCount, type StoryLevel } from '@/lib/stories';
+import { STORIES, STORY_LEVELS, storyMinutes, storyWordCount, type StoryLevel } from '@/lib/stories';
 
 // Levels the learner opened/closed by hand. Session-scoped, so going into a story and
 // back keeps the list as it was.
@@ -114,10 +114,16 @@ export default function StoriesPage() {
                     >
                       <div className="flex-1 min-w-0">
                         <p className={`font-semibold truncate ${isRead ? 'text-gray-500' : 'text-gray-900'}`}>
+                          {story.long && (
+                            <span className="mr-1.5 align-middle text-[0.65rem] font-semibold uppercase tracking-wide bg-amber-50 text-amber-700 rounded-full px-2 py-0.5">
+                              Long read
+                            </span>
+                          )}
                           {story.title}
                         </p>
                         <p className="text-xs text-gray-400 mt-0.5 truncate">
                           {story.titleDe} · {story.topic} · {storyWordCount(story)} words
+                          {story.long && ` · ~${storyMinutes(story)} min`}
                         </p>
                       </div>
                       {isRead ? (

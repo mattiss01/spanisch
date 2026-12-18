@@ -14,6 +14,7 @@ import {
   getStory,
   lookupWord,
   splitSentences,
+  storyMinutes,
   storyWordCount,
   tokenize,
   type Gloss,
@@ -81,14 +82,18 @@ export default function StoryPage() {
   }, [selected]);
 
   // Paragraph → sentences → tokens, so each tapped word knows its sentence (used as the example).
-  const parsed = useMemo(
-    () =>
+  const parsed = useMemo(() => {
+    let chapter = 0;
+    return (
       story?.paragraphs.map(p => ({
         de: p.de,
+        // Long stories: chapter number + title above the paragraph that opens a chapter.
+        heading: p.heading ? { n: ++chapter, es: p.heading, de: p.headingDe } : undefined,
         sentences: splitSentences(p.es).map(s => ({ text: s, chunks: s.split(/(\s+)/).filter(Boolean) })),
-      })) ?? [],
-    [story],
-  );
+      })) ?? []
+    );
+  }, [story]);
+  const chapters = parsed.flatMap(p => (p.heading ? [p.heading] : []));
 
   if (!ready || !profile || profile.direction !== 'de_to_es') {
     return (
@@ -173,8 +178,13 @@ export default function StoryPage() {
             <span className="font-semibold bg-red-50 text-red-700 rounded-full px-2.5 py-0.5">
               {level?.label}
             </span>
+            {story.long && (
+              <span className="font-semibold bg-amber-50 text-amber-700 rounded-full px-2.5 py-0.5">
+                Long read
+              </span>
+            )}
             <span className="text-gray-400">
-              {story.topic} · {storyWordCount(story)} words
+              {story.topic} · {storyWordCount(story)} words · ~{storyMinutes(story)} min
             </span>
             {isRead && (
               <span className="font-semibold bg-green-50 text-green-700 rounded-full px-2.5 py-0.5">
@@ -201,9 +211,55 @@ export default function StoryPage() {
           </button>
         </div>
 
+        {chapters.length > 0 && (
+          <details className="bg-white rounded-2xl border border-gray-100 px-4 py-3 group">
+            <summary className="cursor-pointer text-sm font-semibold text-gray-700 list-none flex items-center gap-2">
+              <span className="text-gray-400 text-xs transition-transform group-open:rotate-90">▶</span>
+              Chapters ({chapters.length})
+            </summary>
+            <ol className="mt-2 space-y-0.5">
+              {chapters.map(c => (
+                <li key={c.n}>
+                  <a
+                    href={`#chapter-${c.n}`}
+                    onClick={e => {
+                      // Scroll ourselves: the router doesn't reliably jump to in-page anchors.
+                      e.preventDefault();
+                      document
+                        .getElementById(`chapter-${c.n}`)
+                        ?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }}
+                    className="flex gap-2 rounded-lg px-2 py-1.5 text-sm text-gray-700 hover:bg-gray-50"
+                  >
+                    <span className="w-5 shrink-0 text-right text-gray-400">{c.n}.</span>
+                    <span>
+                      {c.es}
+                      {distinctDe(c) && <span className="text-gray-400"> · {c.de}</span>}
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </details>
+        )}
+
         <article className="bg-white rounded-2xl border border-gray-100 p-5 space-y-5">
           {parsed.map((p, pi) => (
             <div key={pi} className="space-y-2">
+              {p.heading && (
+                <h2
+                  id={`chapter-${p.heading.n}`}
+                  className={`scroll-mt-4 ${pi > 0 ? 'pt-4 border-t border-gray-100' : ''}`}
+                >
+                  <span className="block text-xs font-semibold uppercase tracking-wide text-gray-400">
+                    Capítulo {p.heading.n}
+                  </span>
+                  <span className="text-lg font-bold text-gray-900">{p.heading.es}</span>
+                  {showGerman && distinctDe(p.heading) && (
+                    <span className="block text-sm text-gray-500 italic">{p.heading.de}</span>
+                  )}
+                </h2>
+              )}
               <p className="text-[1.15rem] leading-relaxed text-gray-900">
                 {p.sentences.map((s, si) => (
                   <span key={si}>
@@ -338,4 +394,11 @@ export default function StoryPage() {
       )}
     </main>
   );
+}
+
+const fold = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+
+/** A chapter's German title, unless it just repeats the Spanish one ("Rocío", "Berlín"). */
+function distinctDe(h: { es: string; de?: string }): string | undefined {
+  return h.de && fold(h.de) !== fold(h.es) ? h.de : undefined;
 }

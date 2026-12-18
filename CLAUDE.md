@@ -74,6 +74,8 @@ alter table stats add column if not exists daily jsonb not null default '{}'::js
   Static content in `lib/stories/` (texts + per-level glossaries + `common-glossary.ts`); every
   word maps to `[base form, German]`, and tapping one offers "Add to vocabulary" (phase 1, catalog
   entry when the base form is in the catalog). Read status is per profile in localStorage.
+  Each level ends with one long read in chapters (`long-*.ts`, glossary in `glossary-long.ts`;
+  paragraphs with `heading` start a chapter).
   Run `node scripts/check-stories.mjs` after editing stories — every word needs a translation.
 - `/race` — **THE RACE**: global competitive leaderboard (see below).
 - `/help`, `/profile`. Nav in `components/Navigation.tsx` (filters items by `onlyDirection`/`onlyLevel`).

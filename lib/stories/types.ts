@@ -9,6 +9,9 @@ export type Glossary = Record<string, Gloss>;
 export interface StoryParagraph {
   es: string;
   de: string;
+  /** Chapter title shown above this paragraph (long stories). */
+  heading?: string;
+  headingDe?: string;
 }
 
 export interface StoryText {
@@ -20,6 +23,8 @@ export interface StoryText {
   paragraphs: StoryParagraph[];
   /** Proper names: shown as plain text, not tappable. */
   names?: string[];
+  /** Long read in chapters: gets a badge in the list and a chapter index. */
+  long?: boolean;
 }
 
 export interface Story extends StoryText {

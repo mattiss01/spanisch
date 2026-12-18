@@ -6,6 +6,10 @@ import { COMMON_GLOSSARY } from './common-glossary';
 import { EASY_GLOSSARIES } from './glossary-easy';
 import { INTERMEDIATE_GLOSSARIES } from './glossary-intermediate';
 import { HARD_GLOSSARIES } from './glossary-hard';
+import { LONG_EASY_STORY } from './long-easy';
+import { LONG_INTERMEDIATE_STORY } from './long-intermediate';
+import { LONG_HARD_STORY } from './long-hard';
+import { LONG_GLOSSARIES } from './glossary-long';
 
 export type { Gloss, Story, StoryLevel } from './types';
 
@@ -13,11 +17,23 @@ const GLOSSARIES: Record<string, Glossary> = {
   ...EASY_GLOSSARIES,
   ...INTERMEDIATE_GLOSSARIES,
   ...HARD_GLOSSARIES,
+  ...LONG_GLOSSARIES,
 };
 
-export const STORIES: Story[] = [...EASY_STORIES, ...INTERMEDIATE_STORIES, ...HARD_STORIES].map(
-  s => ({ ...s, glossary: GLOSSARIES[s.id] ?? {} }),
-);
+// Each level ends with its long read.
+export const STORIES: Story[] = [
+  ...EASY_STORIES,
+  LONG_EASY_STORY,
+  ...INTERMEDIATE_STORIES,
+  LONG_INTERMEDIATE_STORY,
+  ...HARD_STORIES,
+  LONG_HARD_STORY,
+].map(s => ({ ...s, glossary: GLOSSARIES[s.id] ?? {} }));
+
+/** Rough reading time for a learner (~100 words/min). */
+export function storyMinutes(story: Story): number {
+  return Math.max(1, Math.round(storyWordCount(story) / 100));
+}
 
 export const STORY_LEVELS: { id: StoryLevel; label: string; hint: string }[] = [
   { id: 'easy', label: 'Easy', hint: 'Present tense, everyday words' },
