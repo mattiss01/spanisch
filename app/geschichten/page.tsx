@@ -7,25 +7,12 @@ import { useProfile } from '@/lib/use-profile';
 import { useReadStories } from '@/lib/use-read-stories';
 import { STORIES, STORY_LEVELS, storyMinutes, storyWordCount, type StoryLevel } from '@/lib/stories';
 
-// Levels the learner opened/closed by hand. Session-scoped, so going into a story and
-// back keeps the list as it was.
-const OPEN_KEY = 'spanisch_stories_open';
-type OpenState = Partial<Record<StoryLevel, boolean>>;
-
-function loadOpenState(): OpenState {
-  if (typeof window === 'undefined') return {};
-  try {
-    return JSON.parse(sessionStorage.getItem(OPEN_KEY) ?? '{}') as OpenState;
-  } catch {
-    return {};
-  }
-}
-
 export default function StoriesPage() {
   const { profile, ready } = useProfile();
   const router = useRouter();
   const { read } = useReadStories(profile?.id);
-  const [openState, setOpenState] = useState<OpenState>(loadOpenState);
+  // Every level starts collapsed each time the page opens; tapping a header toggles it.
+  const [open, setOpen] = useState<Set<StoryLevel>>(new Set());
 
   useEffect(() => {
     if (!ready) return;
@@ -42,15 +29,15 @@ export default function StoriesPage() {
     );
   }
 
-  // Untouched levels: open the first one that still has unread stories.
-  const firstUnread =
-    STORY_LEVELS.find(l => STORIES.some(s => s.level === l.id && !read.has(s.id)))?.id ?? 'easy';
-  const isOpen = (level: StoryLevel) => openState[level] ?? level === firstUnread;
+  const isOpen = (level: StoryLevel) => open.has(level);
 
   function toggle(level: StoryLevel) {
-    const next = { ...openState, [level]: !isOpen(level) };
-    setOpenState(next);
-    sessionStorage.setItem(OPEN_KEY, JSON.stringify(next));
+    setOpen(prev => {
+      const next = new Set(prev);
+      if (next.has(level)) next.delete(level);
+      else next.add(level);
+      return next;
+    });
   }
 
   return (
