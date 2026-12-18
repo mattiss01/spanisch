@@ -133,4 +133,136 @@ export const HARD_STORIES: StoryText[] = [
       },
     ],
   },
+  {
+    id: 'la-traductora',
+    level: 'hard',
+    topic: 'Work',
+    title: 'La traductora',
+    titleDe: 'Die Übersetzerin',
+    names: ['Beatriz', 'Baviera'],
+    paragraphs: [
+      {
+        es: 'Desde hace quince años, Beatriz traduce novelas del alemán al español. Trabaja sola, en una habitación llena de diccionarios, y a menudo pasa horas buscando la palabra exacta para una sola frase. Sus amigos no entienden cómo puede tener tanta paciencia.',
+        de: 'Seit fünfzehn Jahren übersetzt Beatriz Romane aus dem Deutschen ins Spanische. Sie arbeitet allein, in einem Zimmer voller Wörterbücher, und verbringt oft Stunden damit, das genaue Wort für einen einzigen Satz zu suchen. Ihre Freunde verstehen nicht, wie sie so viel Geduld haben kann.',
+      },
+      {
+        es: 'El año pasado le encargaron traducir una novela muy compleja, llena de juegos de palabras y expresiones regionales. Durante meses estuvo a punto de rendirse más de una vez. Finalmente, decidió escribir al autor, un señor de ochenta años que vivía en un pueblo de Baviera, para pedirle que le explicara algunos pasajes.',
+        de: 'Letztes Jahr bekam sie den Auftrag, einen sehr komplexen Roman voller Wortspiele und regionaler Ausdrücke zu übersetzen. Monatelang war sie mehr als einmal kurz davor aufzugeben. Schließlich beschloss sie, dem Autor zu schreiben, einem achtzigjährigen Herrn, der in einem Dorf in Bayern lebte, um ihn zu bitten, ihr einige Passagen zu erklären.',
+      },
+      {
+        es: 'Para su sorpresa, el autor le contestó con una carta de diez páginas y la invitó a visitarlo. Pasaron una semana entera hablando de su libro, paseando por el bosque y bebiendo café. Cuando la traducción se publicó, el autor dijo en una entrevista que la versión española era casi mejor que el original. Beatriz todavía no se lo cree.',
+        de: 'Zu ihrer Überraschung antwortete ihr der Autor mit einem zehnseitigen Brief und lud sie zu sich ein. Sie verbrachten eine ganze Woche damit, über sein Buch zu sprechen, im Wald spazieren zu gehen und Kaffee zu trinken. Als die Übersetzung erschien, sagte der Autor in einem Interview, die spanische Fassung sei fast besser als das Original. Beatriz kann es immer noch nicht glauben.',
+      },
+    ],
+  },
+  {
+    id: 'desconectada',
+    level: 'hard',
+    topic: 'Media',
+    title: 'Desconectada',
+    titleDe: 'Offline',
+    names: ['Paula'],
+    paragraphs: [
+      {
+        es: 'A los dieciséis años, Paula pasaba más de seis horas al día mirando el móvil. Se comparaba constantemente con otras chicas, se sentía insegura y dormía mal. Un día, después de una discusión con su mejor amiga por un comentario en internet, decidió borrar todas sus redes sociales.',
+        de: 'Mit sechzehn verbrachte Paula mehr als sechs Stunden am Tag damit, aufs Handy zu schauen. Sie verglich sich ständig mit anderen Mädchen, fühlte sich unsicher und schlief schlecht. Eines Tages, nach einem Streit mit ihrer besten Freundin wegen eines Kommentars im Internet, beschloss sie, alle ihre sozialen Netzwerke zu löschen.',
+      },
+      {
+        es: 'Los primeros días fueron más duros de lo que esperaba. Sentía que se estaba perdiendo algo importante y tenía miedo de que sus compañeros se olvidaran de ella. Sin embargo, poco a poco empezó a notar cambios: tenía más tiempo, se concentraba mejor en clase y volvió a leer por placer, algo que no hacía desde niña.',
+        de: 'Die ersten Tage waren härter, als sie erwartet hatte. Sie hatte das Gefühl, etwas Wichtiges zu verpassen, und hatte Angst, dass ihre Mitschüler sie vergessen würden. Doch nach und nach bemerkte sie Veränderungen: Sie hatte mehr Zeit, konnte sich im Unterricht besser konzentrieren und begann wieder, zum Vergnügen zu lesen – etwas, das sie seit ihrer Kindheit nicht mehr getan hatte.',
+      },
+      {
+        es: 'Hoy, dos años después, Paula ha vuelto a usar algunas aplicaciones, pero con reglas claras: nunca antes de desayunar y nunca en la cama. No cree que las redes sociales sean malas en sí mismas, pero está convencida de que conviene usarlas con cuidado. «El móvil es una herramienta», dice, «no debería ser el que decida cómo te sientes».',
+        de: 'Heute, zwei Jahre später, benutzt Paula wieder einige Apps, aber mit klaren Regeln: nie vor dem Frühstück und nie im Bett. Sie glaubt nicht, dass soziale Netzwerke an sich schlecht sind, ist aber überzeugt, dass man sie mit Bedacht nutzen sollte. „Das Handy ist ein Werkzeug“, sagt sie, „es sollte nicht bestimmen, wie du dich fühlst.“',
+      },
+    ],
+  },
+  {
+    id: 'el-huerto-del-barrio',
+    level: 'hard',
+    topic: 'Community',
+    title: 'El huerto del barrio',
+    titleDe: 'Der Gemeinschaftsgarten',
+    names: ['Vallecas'],
+    paragraphs: [
+      {
+        es: 'Cuando el ayuntamiento anunció que iba a vender el solar vacío que había junto al colegio, un grupo de vecinos de Vallecas propuso algo diferente: convertirlo en un huerto comunitario. Al principio, casi nadie creyó que el proyecto fuera a salir adelante.',
+        de: 'Als die Stadtverwaltung ankündigte, das leere Grundstück neben der Schule verkaufen zu wollen, schlug eine Gruppe von Nachbarn aus Vallecas etwas anderes vor: es in einen Gemeinschaftsgarten zu verwandeln. Am Anfang glaubte fast niemand, dass das Projekt Erfolg haben würde.',
+      },
+      {
+        es: 'Tuvieron que reunir firmas, presentar planos y convencer a los políticos de que el huerto beneficiaría a todo el barrio. Tras casi un año de reuniones, consiguieron un permiso temporal. Entonces empezó el trabajo de verdad: quitar la basura, preparar la tierra y construir un sistema de riego con materiales reciclados.',
+        de: 'Sie mussten Unterschriften sammeln, Pläne vorlegen und die Politiker davon überzeugen, dass der Garten dem ganzen Viertel nützen würde. Nach fast einem Jahr voller Sitzungen bekamen sie eine vorläufige Genehmigung. Dann begann die eigentliche Arbeit: den Müll wegräumen, die Erde vorbereiten und eine Bewässerungsanlage aus recycelten Materialien bauen.',
+      },
+      {
+        es: 'Hoy, el huerto produce tomates, lechugas, calabacines y hierbas aromáticas. Los alumnos del colegio vienen una vez por semana a aprender de dónde sale lo que comen, y los mayores del barrio, muchos de los cuales crecieron en el campo, les enseñan trucos que no aparecen en ningún libro. Aunque el permiso sigue siendo provisional, los vecinos confían en que nadie se atreva a quitarles lo que han construido juntos.',
+        de: 'Heute wachsen im Garten Tomaten, Salat, Zucchini und Kräuter. Die Schüler der Schule kommen einmal pro Woche, um zu lernen, woher das kommt, was sie essen, und die Älteren aus dem Viertel, von denen viele auf dem Land aufgewachsen sind, bringen ihnen Tricks bei, die in keinem Buch stehen. Auch wenn die Genehmigung immer noch vorläufig ist, vertrauen die Nachbarn darauf, dass niemand es wagen wird, ihnen wegzunehmen, was sie gemeinsam aufgebaut haben.',
+      },
+    ],
+  },
+  {
+    id: 'un-billete-de-ida',
+    level: 'hard',
+    topic: 'Migration',
+    title: 'Un billete de ida',
+    titleDe: 'Ein Ticket ohne Rückfahrt',
+    names: ['Andrea', 'Caracas', 'Valencia', 'España'],
+    paragraphs: [
+      {
+        es: 'Hace seis años, Andrea dejó Caracas con una maleta, un billete de ida y la dirección de una prima que vivía en Valencia. Tenía veintiocho años, un título de arquitecta y muy pocas certezas. Lo único que sabía era que, si se quedaba, tendría que renunciar a muchos de sus sueños.',
+        de: 'Vor sechs Jahren verließ Andrea Caracas mit einem Koffer, einem einfachen Ticket und der Adresse einer Cousine, die in Valencia lebte. Sie war achtundzwanzig, hatte einen Abschluss als Architektin und nur sehr wenige Gewissheiten. Das Einzige, was sie wusste, war, dass sie auf viele ihrer Träume würde verzichten müssen, wenn sie bliebe.',
+      },
+      {
+        es: 'Los primeros meses fueron agotadores. Su título no estaba reconocido en España, así que trabajó como camarera mientras hacía los trámites para convalidarlo. Echaba de menos a su familia, la comida de su abuela y hasta el ruido de su ciudad. Muchas noches se preguntaba si había tomado la decisión correcta.',
+        de: 'Die ersten Monate waren erschöpfend. Ihr Abschluss wurde in Spanien nicht anerkannt, also arbeitete sie als Kellnerin, während sie die Formalitäten für die Anerkennung erledigte. Sie vermisste ihre Familie, das Essen ihrer Großmutter und sogar den Lärm ihrer Stadt. In vielen Nächten fragte sie sich, ob sie die richtige Entscheidung getroffen hatte.',
+      },
+      {
+        es: 'Hoy trabaja en un estudio de arquitectura y ha diseñado su primera casa. Sigue llamando a su madre todos los días y, cada diciembre, prepara hallacas para sus amigos españoles, que ya las esperan con impaciencia. Cuando alguien le pregunta de dónde es, Andrea sonríe y dice que es de dos sitios a la vez, y que eso, lejos de ser un problema, la ha hecho más fuerte.',
+        de: 'Heute arbeitet sie in einem Architekturbüro und hat ihr erstes Haus entworfen. Sie ruft immer noch jeden Tag ihre Mutter an, und jeden Dezember macht sie Hallacas für ihre spanischen Freunde, die schon ungeduldig darauf warten. Wenn jemand sie fragt, woher sie kommt, lächelt Andrea und sagt, dass sie von zwei Orten zugleich ist – und dass sie das, weit davon entfernt, ein Problem zu sein, stärker gemacht hat.',
+      },
+    ],
+  },
+  {
+    id: 'la-ultima-funcion',
+    level: 'hard',
+    topic: 'Culture',
+    title: 'La última función',
+    titleDe: 'Die letzte Vorstellung',
+    names: ['Ideal', 'Fermín'],
+    paragraphs: [
+      {
+        es: 'El cine Ideal llevaba setenta años abierto en el centro del pueblo cuando su dueño, don Fermín, anunció que lo cerraría a final de mes. Las plataformas digitales y los grandes centros comerciales habían dejado la sala casi vacía, y él, con ochenta y dos años, ya no tenía fuerzas para seguir luchando.',
+        de: 'Das Kino Ideal war seit siebzig Jahren im Ortszentrum geöffnet, als sein Besitzer, Don Fermín, ankündigte, dass er es Ende des Monats schließen würde. Streamingdienste und große Einkaufszentren hatten den Saal fast leer zurückgelassen, und er hatte mit zweiundachtzig Jahren keine Kraft mehr, weiterzukämpfen.',
+      },
+      {
+        es: 'La noticia corrió como la pólvora. Personas que no habían pisado el cine en años recordaron de repente su primera cita, la película que vieron con su padre o el beso que se dieron en la última fila. Alguien propuso organizar una despedida a la altura de lo que aquel lugar había significado para tantas generaciones.',
+        de: 'Die Nachricht verbreitete sich wie ein Lauffeuer. Menschen, die das Kino seit Jahren nicht mehr betreten hatten, erinnerten sich plötzlich an ihr erstes Date, an den Film, den sie mit ihrem Vater gesehen hatten, oder an den Kuss in der letzten Reihe. Jemand schlug vor, einen Abschied zu organisieren, der dem gerecht würde, was dieser Ort für so viele Generationen bedeutet hatte.',
+      },
+      {
+        es: 'La noche de la última función, la cola daba la vuelta a la manzana. Proyectaron la misma película con la que el cine se había inaugurado en los años cincuenta. Al terminar, el público se puso de pie y aplaudió durante varios minutos. Don Fermín, emocionado, apenas pudo hablar. Solo dijo que nunca había imaginado que una sala oscura pudiera guardar tanta luz.',
+        de: 'Am Abend der letzten Vorstellung reichte die Schlange einmal um den Block. Sie zeigten denselben Film, mit dem das Kino in den Fünfzigerjahren eröffnet worden war. Am Ende stand das Publikum auf und applaudierte minutenlang. Don Fermín war so gerührt, dass er kaum sprechen konnte. Er sagte nur, er hätte sich nie vorstellen können, dass ein dunkler Saal so viel Licht in sich tragen könnte.',
+      },
+    ],
+  },
+  {
+    id: 'el-examen-de-conducir',
+    level: 'hard',
+    topic: 'Everyday life',
+    title: 'El examen de conducir',
+    titleDe: 'Die Fahrprüfung',
+    names: ['Gonzalo'],
+    paragraphs: [
+      {
+        es: 'Gonzalo había suspendido el examen práctico de conducir dos veces. La primera, por saltarse un stop que, según él, estaba escondido detrás de un árbol; la segunda, por ponerse tan nervioso que confundió el freno con el embrague. A la tercera, sus amigos ya hacían apuestas sobre si aprobaría.',
+        de: 'Gonzalo war zweimal durch die praktische Fahrprüfung gefallen. Beim ersten Mal, weil er ein Stoppschild überfahren hatte, das seiner Meinung nach hinter einem Baum versteckt war; beim zweiten Mal, weil er so nervös wurde, dass er Bremse und Kupplung verwechselte. Beim dritten Mal schlossen seine Freunde schon Wetten darauf ab, ob er bestehen würde.',
+      },
+      {
+        es: 'La mañana del examen, su profesora de autoescuela le aconsejó que respirara hondo y que imaginara que llevaba a su abuela al mercado. El examinador, un hombre de pocas palabras, subió al coche sin sonreír. Durante los primeros minutos todo fue bien, hasta que un perro cruzó la calle de repente y Gonzalo tuvo que frenar en seco.',
+        de: 'Am Morgen der Prüfung riet ihm seine Fahrlehrerin, tief durchzuatmen und sich vorzustellen, er würde seine Oma zum Markt fahren. Der Prüfer, ein wortkarger Mann, stieg ohne zu lächeln ins Auto. In den ersten Minuten lief alles gut, bis plötzlich ein Hund über die Straße lief und Gonzalo eine Vollbremsung machen musste.',
+      },
+      {
+        es: 'Pensó que había vuelto a suspender, pero el examinador se limitó a apuntar algo en su hoja. Al terminar, le dijo que había reaccionado como un conductor con experiencia. Gonzalo salió del coche con el aprobado en la mano y llamó a su abuela, que le pidió que la llevara, efectivamente, al mercado.',
+        de: 'Er dachte, er sei wieder durchgefallen, aber der Prüfer notierte nur etwas auf seinem Blatt. Am Ende sagte er ihm, er habe wie ein erfahrener Fahrer reagiert. Gonzalo stieg mit dem bestandenen Ergebnis in der Hand aus dem Auto und rief seine Oma an, die ihn bat, sie – tatsächlich – zum Markt zu fahren.',
+      },
+    ],
+  },
 ];

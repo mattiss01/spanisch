@@ -113,4 +113,132 @@ export const EASY_STORIES: StoryText[] = [
       },
     ],
   },
+  {
+    id: 'el-cumpleanos-de-leo',
+    level: 'easy',
+    topic: 'Celebrations',
+    title: 'El cumpleaños de Leo',
+    titleDe: 'Leos Geburtstag',
+    names: ['Leo'],
+    paragraphs: [
+      {
+        es: 'Hoy es el cumpleaños de Leo. Cumple ocho años. Por la mañana, sus padres le cantan una canción en la cama. Después, Leo abre sus regalos: un balón de fútbol, un libro de dinosaurios y una camiseta roja.',
+        de: 'Heute hat Leo Geburtstag. Er wird acht Jahre alt. Am Morgen singen ihm seine Eltern im Bett ein Lied vor. Danach öffnet Leo seine Geschenke: einen Fußball, ein Buch über Dinosaurier und ein rotes T-Shirt.',
+      },
+      {
+        es: 'Por la tarde, sus amigos vienen a casa. Juegan en el jardín y comen pizza. Luego, su madre trae una tarta de chocolate con ocho velas. Todos cantan «Cumpleaños feliz». Leo cierra los ojos, piensa un deseo y sopla las velas. ¿Cuál es su deseo? Es un secreto.',
+        de: 'Am Nachmittag kommen seine Freunde zu Besuch. Sie spielen im Garten und essen Pizza. Dann bringt seine Mutter einen Schokoladenkuchen mit acht Kerzen. Alle singen „Zum Geburtstag viel Glück“. Leo schließt die Augen, wünscht sich etwas und bläst die Kerzen aus. Was ist sein Wunsch? Das ist ein Geheimnis.',
+      },
+    ],
+  },
+  {
+    id: 'en-el-restaurante',
+    level: 'easy',
+    topic: 'Food & drink',
+    title: 'En el restaurante',
+    titleDe: 'Im Restaurant',
+    names: ['Julia', 'Marco'],
+    paragraphs: [
+      {
+        es: 'Julia y Marco tienen hambre. Entran en un restaurante pequeño cerca de la plaza. El camarero es muy amable. —Buenas noches. ¿Una mesa para dos? —pregunta. —Sí, por favor —responde Julia.',
+        de: 'Julia und Marco haben Hunger. Sie gehen in ein kleines Restaurant in der Nähe des Platzes. Der Kellner ist sehr freundlich. „Guten Abend. Ein Tisch für zwei?“, fragt er. „Ja, bitte“, antwortet Julia.',
+      },
+      {
+        es: 'Miran la carta. Julia pide una ensalada y pescado con patatas. Marco pide sopa de verduras y pollo con arroz. Para beber, piden agua y dos zumos de naranja. La comida llega rápido y está deliciosa.',
+        de: 'Sie schauen in die Speisekarte. Julia bestellt einen Salat und Fisch mit Kartoffeln. Marco bestellt Gemüsesuppe und Hähnchen mit Reis. Zum Trinken bestellen sie Wasser und zwei Orangensäfte. Das Essen kommt schnell und ist köstlich.',
+      },
+      {
+        es: 'De postre, comparten un flan. Al final, Marco pide la cuenta. —Son treinta euros —dice el camarero. Marco paga con tarjeta y deja una propina. Julia y Marco salen del restaurante muy contentos.',
+        de: 'Zum Nachtisch teilen sie sich einen Flan. Am Ende bittet Marco um die Rechnung. „Das macht dreißig Euro“, sagt der Kellner. Marco bezahlt mit Karte und gibt Trinkgeld. Julia und Marco verlassen das Restaurant sehr zufrieden.',
+      },
+    ],
+  },
+  {
+    id: 'el-gato-de-nuria',
+    level: 'easy',
+    topic: 'Animals',
+    title: 'El gato de Nuria',
+    titleDe: 'Nurias Kater',
+    names: ['Nuria', 'Sombra'],
+    paragraphs: [
+      {
+        es: 'Nuria tiene un gato negro. Se llama Sombra. Sombra es muy curioso y un poco perezoso. Duerme mucho, sobre todo en el sofá o encima de la ropa limpia.',
+        de: 'Nuria hat einen schwarzen Kater. Er heißt Sombra. Sombra ist sehr neugierig und ein bisschen faul. Er schläft viel, vor allem auf dem Sofa oder auf der sauberen Wäsche.',
+      },
+      {
+        es: 'Cada mañana, Sombra espera a Nuria en la cocina. Quiere su desayuno. Cuando Nuria abre la lata de comida, el gato corre muy rápido. Después de comer, se lava la cara con las patas.',
+        de: 'Jeden Morgen wartet Sombra in der Küche auf Nuria. Er will sein Frühstück. Wenn Nuria die Futterdose öffnet, rennt der Kater ganz schnell herbei. Nach dem Fressen wäscht er sich mit den Pfoten das Gesicht.',
+      },
+      {
+        es: 'Por la noche, Nuria lee en la cama y Sombra se acuesta a su lado. Él no habla, claro, pero Nuria sabe que está feliz porque ronronea. Para ella, Sombra no es solo un gato: es su mejor amigo.',
+        de: 'Abends liest Nuria im Bett, und Sombra legt sich neben sie. Er spricht natürlich nicht, aber Nuria weiß, dass er glücklich ist, weil er schnurrt. Für sie ist Sombra nicht nur ein Kater: Er ist ihr bester Freund.',
+      },
+    ],
+  },
+  {
+    id: 'ropa-nueva',
+    level: 'easy',
+    topic: 'Shopping',
+    title: 'Ropa nueva',
+    titleDe: 'Neue Kleidung',
+    names: ['Andrés'],
+    paragraphs: [
+      {
+        es: 'Andrés necesita ropa nueva para el invierno. El sábado va a una tienda grande en el centro comercial. Busca un abrigo, unos pantalones y unos zapatos.',
+        de: 'Andrés braucht neue Kleidung für den Winter. Am Samstag geht er in ein großes Geschäft im Einkaufszentrum. Er sucht einen Mantel, eine Hose und Schuhe.',
+      },
+      {
+        es: 'Primero se prueba un abrigo gris. Es bonito, pero es muy grande. La dependienta le trae otro más pequeño. —Este le queda perfecto —dice ella. Andrés se mira en el espejo y sonríe.',
+        de: 'Zuerst probiert er einen grauen Mantel an. Er ist schön, aber sehr groß. Die Verkäuferin bringt ihm einen kleineren. „Dieser passt Ihnen perfekt“, sagt sie. Andrés schaut sich im Spiegel an und lächelt.',
+      },
+      {
+        es: 'Los pantalones son baratos, pero los zapatos son caros. Andrés piensa un momento y decide comprar todo. En la caja paga ciento veinte euros. Ahora está listo para el frío.',
+        de: 'Die Hose ist billig, aber die Schuhe sind teuer. Andrés denkt kurz nach und beschließt, alles zu kaufen. An der Kasse bezahlt er hundertzwanzig Euro. Jetzt ist er bereit für die Kälte.',
+      },
+    ],
+  },
+  {
+    id: 'un-dia-en-la-playa',
+    level: 'easy',
+    topic: 'Free time',
+    title: 'Un día en la playa',
+    titleDe: 'Ein Tag am Strand',
+    names: ['García', 'Lola', 'Hugo'],
+    paragraphs: [
+      {
+        es: 'Es verano y hace mucho calor. La familia García va a la playa en coche. Llevan toallas, una sombrilla, agua y bocadillos. El viaje dura una hora.',
+        de: 'Es ist Sommer und sehr heiß. Familie García fährt mit dem Auto an den Strand. Sie nehmen Handtücher, einen Sonnenschirm, Wasser und belegte Brötchen mit. Die Fahrt dauert eine Stunde.',
+      },
+      {
+        es: 'En la playa, los niños, Lola y Hugo, construyen un castillo de arena. El padre lee el periódico y la madre nada en el mar. El agua está un poco fría, pero es muy clara.',
+        de: 'Am Strand bauen die Kinder, Lola und Hugo, eine Sandburg. Der Vater liest Zeitung und die Mutter schwimmt im Meer. Das Wasser ist ein bisschen kalt, aber sehr klar.',
+      },
+      {
+        es: 'A mediodía comen los bocadillos debajo de la sombrilla. Por la tarde, compran helados: uno de fresa, uno de limón y dos de vainilla. Cuando el sol baja, vuelven a casa cansados, pero felices.',
+        de: 'Mittags essen sie die Brötchen unter dem Sonnenschirm. Am Nachmittag kaufen sie Eis: eins mit Erdbeere, eins mit Zitrone und zwei mit Vanille. Als die Sonne untergeht, fahren sie müde, aber glücklich nach Hause.',
+      },
+    ],
+  },
+  {
+    id: 'la-escuela-de-pedro',
+    level: 'easy',
+    topic: 'School',
+    title: 'La escuela de Pedro',
+    titleDe: 'Pedros Schule',
+    names: ['Pedro', 'Sevilla', 'Isabel'],
+    paragraphs: [
+      {
+        es: 'Pedro tiene nueve años y va a una escuela en Sevilla. Las clases empiezan a las nueve. Su asignatura favorita es la música, porque toca la flauta. No le gustan mucho las matemáticas, son difíciles para él.',
+        de: 'Pedro ist neun Jahre alt und geht in Sevilla zur Schule. Der Unterricht beginnt um neun. Sein Lieblingsfach ist Musik, weil er Flöte spielt. Mathe mag er nicht so gern, sie ist schwierig für ihn.',
+      },
+      {
+        es: 'Su maestra se llama Isabel. Es simpática y paciente. En el recreo, Pedro juega al fútbol con sus compañeros en el patio. A veces también intercambian cromos.',
+        de: 'Seine Lehrerin heißt Isabel. Sie ist nett und geduldig. In der Pause spielt Pedro mit seinen Mitschülern auf dem Schulhof Fußball. Manchmal tauschen sie auch Sammelbilder.',
+      },
+      {
+        es: 'A las dos, su abuelo lo recoge en la puerta de la escuela. Caminan juntos a casa y Pedro le cuenta todo lo que ha aprendido. Por la tarde, hace los deberes y después juega con su hermano.',
+        de: 'Um zwei holt ihn sein Opa am Schultor ab. Sie gehen zusammen nach Hause, und Pedro erzählt ihm alles, was er gelernt hat. Am Nachmittag macht er seine Hausaufgaben und spielt danach mit seinem Bruder.',
+      },
+    ],
+  },
 ];
