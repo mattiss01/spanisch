@@ -46,6 +46,7 @@ read-modify-write so a failed read can't overwrite real data with an empty list.
 - `stats` — one row per user. Cumulative totals + `streak` + **`daily` jsonb** (Berlin-date → activity count).
 - `conjugation`, `article`, `article_topics` — one JSONB row per user (arrays of records).
 - `race` — **one global row** `id='global'` holding `{ points, dailyCounts, settledDates, highscores }`.
+  The same table also holds one `stories_read:<user>` row per profile (`{ ids: [...] }`).
 
 ### ⚠️ Manual SQL migrations (no migrations dir — tables are created by hand)
 Two things must exist in Supabase or features silently break:
@@ -73,7 +74,9 @@ alter table stats add column if not exists daily jsonb not null default '{}'::js
 - `/geschichten` — "Stories": graded Spanish reading (Easy / Intermediate / Hard), de→es only.
   Static content in `lib/stories/` (texts + per-level glossaries + `common-glossary.ts`); every
   word maps to `[base form, German]`, and tapping one offers "Add to vocabulary" (phase 1, catalog
-  entry when the base form is in the catalog). Read status is per profile in localStorage.
+  entry when the base form is in the catalog). Read status syncs across devices via
+  `/api/data/stories-read` (row `stories_read:<user>` in the generic `race` table; localStorage
+  is only a cache, and old local-only marks are uploaded once per device).
   Each level ends with one long read in chapters (`long-*.ts`, glossary in `glossary-long.ts`;
   paragraphs with `heading` start a chapter).
   Run `node scripts/check-stories.mjs` after editing stories — every word needs a translation.

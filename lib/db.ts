@@ -316,3 +316,27 @@ export async function setRaceState(state: RaceState): Promise<void> {
     .upsert({ id: RACE_ROW_ID, data: state }, { onConflict: 'id' });
   if (error) throw new Error(error.message);
 }
+
+// ─── stories read (per-user list of story ids) ───────────────────────────────────
+// Stored in the generic `race` table (id text pk, data jsonb) under its own id, so no
+// new table / migration is needed. getRaceState only ever reads id='global'.
+
+const storiesReadId = (userId: string) => `stories_read:${userId}`;
+
+export async function getStoriesRead(userId: string): Promise<string[]> {
+  const { data, error } = await db()
+    .from('race')
+    .select('data')
+    .eq('id', storiesReadId(userId))
+    .maybeSingle();
+  if (error) throw new Error(error.message);
+  const ids = (data?.data as { ids?: unknown } | undefined)?.ids;
+  return Array.isArray(ids) ? ids.filter((x): x is string => typeof x === 'string') : [];
+}
+
+export async function setStoriesRead(userId: string, ids: string[]): Promise<void> {
+  const { error } = await db()
+    .from('race')
+    .upsert({ id: storiesReadId(userId), data: { ids } }, { onConflict: 'id' });
+  if (error) throw new Error(error.message);
+}
